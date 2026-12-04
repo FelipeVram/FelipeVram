@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; font-size: 12px; }
+      .title { font-family: 'Segoe UI', sans-serif; font-size: 11px; fill: #8B949E; font-weight: 600; }
+      .kw { fill: #FF7B72; }
+      .type { fill: #79C0FF; }
+      .fn { fill: #D2A8FF; }
+      .str { fill: #A5D6FF; }
+      .num { fill: #79C0FF; }
+      .cmt { fill: #8B949E; font-style: italic; }
+      .txt { fill: #C9D1D9; }
+      .acc { fill: #00D9FF; }
+      .ok { fill: #3FB950; }
+
+      .line1 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.2s; }
+      .line2 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.6s; }
+      .line3 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.0s; }
+      .line4 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.4s; }
+      .line5 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.8s; }
+      .line6 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.2s; }
+      .line7 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.6s; }
+      .line8 { opacity: 0; animation: fadeIn 0.4s ease forwards 3.0s; }
+      .line9 { opacity: 0; animation: fadeIn 0.4s ease forwards 3.4s; }
+
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+      .pulse {
+        animation: pulseGlow 2.4s ease-in-out infinite;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(3px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="416" height="256" rx="12" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.8"/>
+
+  <!-- Top Bar -->
+  <path d="M2 14 C2 7.37 7.37 2 14 2 H406 C412.63 2 418 7.37 418 14 V34 H2 Z" fill="#161B22"/>
+  <line x1="2" y1="34" x2="418" y2="34" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="20" cy="18" r="5" fill="#FF5F56"/>
+  <circle cx="36" cy="18" r="5" fill="#FFBD2E"/>
+  <circle cx="52" cy="18" r="5" fill="#27C93F"/>
+  <text x="210" y="22" text-anchor="middle" class="title">felipe@unifap: ~/profile.cpp</text>
+
+  <!-- Status Dot -->
+  <circle cx="396" cy="18" r="4" fill="#00D9FF" class="pulse"/>
+
+  <!-- Code Content -->
+  <g class="mono">
+    <text x="18" y="60" class="line1"><tspan class="kw">#include</tspan> <tspan class="str">&lt;bits/stdc++.h&gt;</tspan></text>
+    <text x="18" y="80" class="line2"><tspan class="kw">struct</tspan> <tspan class="type">Developer</tspan> <tspan class="txt">{</tspan></text>
+    <text x="34" y="100" class="line3"><tspan class="type">string</tspan> <tspan class="txt">name = </tspan><tspan class="str">"Felipe Araújo"</tspan><tspan class="txt">;</tspan></text>
+    <text x="34" y="120" class="line4"><tspan class="type">string</tspan> <tspan class="txt">uni  = </tspan><tspan class="str">"CS @ UNIFAP (2º Sem)"</tspan><tspan class="txt">;</tspan></text>
+    <text x="34" y="140" class="line5"><tspan class="type">string</tspan> <tspan class="txt">main = </tspan><tspan class="str">"C++ / C / Python"</tspan><tspan class="txt">;</tspan></text>
+    <text x="34" y="160" class="line6"><tspan class="type">string</tspan> <tspan class="txt">goal = </tspan><tspan class="str">"First Tech Internship"</tspan><tspan class="txt">;</tspan></text>
+    <text x="34" y="180" class="line7"><tspan class="type">bool</tspan>   <tspan class="txt">sbc_honorable_mention = </tspan><tspan class="kw">true</tspan><tspan class="txt">;</tspan></text>
+    <text x="18" y="200" class="line8"><tspan class="txt">};</tspan></text>
+    <text x="18" y="228" class="line9">
+      <tspan class="ok">➜</tspan> <tspan class="acc">./run_future</tspan> <tspan class="cmt">// Ready to build &amp; compete!</tspan>
+    </text>
+    <rect x="316" y="217" width="8" height="14" fill="#00D9FF" class="cursor"/>
+  </g>
+</svg>

@@ -1,21 +1,21 @@
 <!-- Banner Animado Tech -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:0A2540,100:00D9FF&height=210&section=header&text=Felipe%20Ara%C3%BAjo&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%40%20UNIFAP%20%7C%20Programador%20Competitivo%20%7C%20C%2B%2B%20%26%20Python&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Banner Felipe Araújo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E3A5F&height=210&section=header&text=Felipe%20Ara%C3%BAjo&fontSize=52&fontColor=E6EDF3&fontAlignY=38&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%40%20UNIFAP%20%7C%20Programador%20Competitivo%20%7C%20C%2B%2B%20%26%20Python&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Banner Felipe Araújo" />
 </div>
 
 <!-- Efeito de Digitação -->
 <div align="center">
   <a href="https://github.com/FelipeVram">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNIFAP+(2%C2%BA+Semestre);Programador+Competitivo+em+C%2B%2B+%7C+Men%C3%A7%C3%A3o+Honrosa+SBC;Construindo+o+PayCount+(Previs%C3%B5es+Financeiras+%2B+LLMs);Em+busca+do+meu+primeiro+Est%C3%A1gio+em+Tecnologia!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNIFAP+(2%C2%BA+Semestre);Programador+Competitivo+em+C%2B%2B+%7C+Men%C3%A7%C3%A3o+Honrosa+SBC;Construindo+o+PayCount+(Previs%C3%B5es+Financeiras+%2B+LLMs);Em+busca+do+meu+primeiro+Est%C3%A1gio+em+Tecnologia!" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- Badges de Status & Contador de Visitas -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=FelipeVram&label=VISITAS+NO+PERFIL&color=00d9ff&style=for-the-badge" alt="Contador de Visitas" />
-  <img src="https://img.shields.io/badge/STATUS-BUSCANDO%20EST%C3%81GIO-00D9FF?style=for-the-badge&logo=rocket&logoColor=0D1117&labelColor=0D1117" alt="Buscando Estágio" />
-  <img src="https://img.shields.io/badge/UNIFAP-CI%C3%8ANCIA%20DA%20COMPUTA%C3%87%C3%83O-38BDF8?style=for-the-badge&logo=academia&logoColor=FFFFFF&labelColor=0D1117" alt="UNIFAP" />
-  <img src="https://img.shields.io/badge/INGL%C3%8AS-INTERMEDI%C3%81RIO-7C3AED?style=for-the-badge&logo=googletranslate&logoColor=FFFFFF&labelColor=0D1117" alt="Inglês Intermediário" />
+  <img src="https://komarev.com/ghpvc/?username=FelipeVram&label=VISITAS+NO+PERFIL&color=1E3A5F&style=for-the-badge" alt="Contador de Visitas" />
+  <img src="https://img.shields.io/badge/STATUS-BUSCANDO%20EST%C3%81GIO-1F4E79?style=for-the-badge&logo=rocket&logoColor=FFFFFF&labelColor=161B22" alt="Buscando Estágio" />
+  <img src="https://img.shields.io/badge/UNIFAP-CI%C3%8ANCIA%20DA%20COMPUTA%C3%87%C3%83O-2B4C7E?style=for-the-badge&logo=academia&logoColor=FFFFFF&labelColor=161B22" alt="UNIFAP" />
+  <img src="https://img.shields.io/badge/INGL%C3%8AS-INTERMEDI%C3%81RIO-4C3A7A?style=for-the-badge&logo=googletranslate&logoColor=FFFFFF&labelColor=161B22" alt="Inglês Intermediário" />
 </div>
 
 <br/>
@@ -60,13 +60,13 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
         </p>
         <p>
           <a href="https://codeforces.com/profile/Araujo_Fe" target="_blank">
-            <img src="https://img.shields.io/badge/Codeforces-Araujo__Fe-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=FFFFFF&labelColor=161B22" alt="Codeforces" />
+            <img src="https://img.shields.io/badge/Codeforces-Araujo__Fe-1E3A5F?style=for-the-badge&logo=codeforces&logoColor=FFFFFF&labelColor=161B22" alt="Codeforces" />
           </a>
           <a href="https://judge.beecrowd.com/pt/profile/1240223" target="_blank">
-            <img src="https://img.shields.io/badge/beecrowd-Perfil-7C3AED?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=161B22" alt="beecrowd" />
+            <img src="https://img.shields.io/badge/beecrowd-Perfil-4C3A7A?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=161B22" alt="beecrowd" />
           </a>
           <a href="https://github.com/FelipeVram/BeeCrowd-Codeforces-Questoes" target="_blank">
-            <img src="https://img.shields.io/badge/Solu%C3%A7%C3%B5es-C%2B%2B%20Repo-00D9FF?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=161B22" alt="Repositório de Questões" />
+            <img src="https://img.shields.io/badge/Solu%C3%A7%C3%B5es-C%2B%2B%20Repo-1F4E79?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161B22" alt="Repositório de Questões" />
           </a>
         </p>
       </td>
@@ -92,13 +92,13 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
           <li>🚧 <em>Status: Em desenvolvimento ativo</em></li>
         </ul>
         <p>
-          <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-00D9FF?style=flat-square&labelColor=0D1117" alt="Status" />
-          <img src="https://img.shields.io/badge/AI--Assisted-LLMs-7C3AED?style=flat-square&labelColor=0D1117" alt="LLMs" />
-          <img src="https://img.shields.io/badge/Foco-Finan%C3%A7as%20%26%20Previs%C3%B5es-3FB950?style=flat-square&labelColor=0D1117" alt="Finanças" />
+          <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-1F4E79?style=flat-square&labelColor=161B22" alt="Status" />
+          <img src="https://img.shields.io/badge/AI--Assisted-LLMs-4C3A7A?style=flat-square&labelColor=161B22" alt="LLMs" />
+          <img src="https://img.shields.io/badge/Foco-Finan%C3%A7as%20%26%20Previs%C3%B5es-236B43?style=flat-square&labelColor=161B22" alt="Finanças" />
         </p>
         <!-- Quando o repositório estiver público, substitua o link abaixo pelo link do PayCount -->
         <a href="https://github.com/FelipeVram?tab=repositories">
-          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rios-GitHub-161B22?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Ver Repositórios" />
+          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rios-GitHub-1E3A5F?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161B22" alt="Ver Repositórios" />
         </a>
       </td>
       <td width="35%" align="center" valign="middle">
@@ -126,7 +126,7 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Estruturas%20de%20Dados-00D9FF?style=for-the-badge&logo=thealgorithms&logoColor=0D1117" alt="Estruturas de Dados" />
+  <img src="https://img.shields.io/badge/Estruturas%20de%20Dados-1F4E79?style=for-the-badge&logo=thealgorithms&logoColor=FFFFFF" alt="Estruturas de Dados" />
 </p>
 
 ### 🧰 IDE & Ferramentas
@@ -150,18 +150,10 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 
 <div align="center">
   <a href="https://github.com/FelipeVram">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=FelipeVram&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00D9FF&icon_color=38BDF8&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="GitHub Stats" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=FelipeVram&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7AA2F7&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/FelipeVram">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeVram&layout=compact&langs_count=8&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="Top Languages" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/FelipeVram">
-    <img src="https://streak-stats.demolab.com?user=FelipeVram&theme=transparent&hide_border=false&border=30363D&border_radius=10&background=0D1117&ring=00D9FF&fire=38BDF8&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeVram&layout=compact&langs_count=8&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="Top Languages" />
   </a>
 </div>
 
@@ -169,7 +161,15 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 
 <div align="center">
   <a href="https://github.com/FelipeVram">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipeVram&bg_color=0D1117&color=00D9FF&line=38BDF8&point=FFFFFF&area=true&area_color=00D9FF&border_color=30363D&hide_border=false&radius=10" width="95%" alt="Activity Graph" />
+    <img src="https://streak-stats.demolab.com?user=FelipeVram&theme=transparent&hide_border=false&border=30363D&border_radius=10&background=0D1117&ring=4A6FA5&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/FelipeVram">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipeVram&bg_color=0D1117&color=7AA2F7&line=4A6FA5&point=C9D1D9&area=true&area_color=1E3A5F&border_color=30363D&hide_border=false&radius=10" width="95%" alt="Activity Graph" />
   </a>
 </div>
 
@@ -193,19 +193,19 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
   <p>Aberto a oportunidades de <strong>estágio</strong>, projetos interessantes, estudos em grupo e bate-papos sobre tecnologia e programação competitiva!</p>
 
   <a href="https://github.com/FelipeVram" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/felipe-ara%C3%BAjo-4b3233365/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1F4E79?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:fp562708@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/E--mail-8B2635?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://codeforces.com/profile/Araujo_Fe" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+    <img src="https://img.shields.io/badge/Codeforces-1E3A5F?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
   <a href="https://judge.beecrowd.com/pt/profile/1240223" target="_blank">
-    <img src="https://img.shields.io/badge/beecrowd-7C3AED?style=for-the-badge&logo=codechef&logoColor=white" alt="beecrowd" />
+    <img src="https://img.shields.io/badge/beecrowd-4C3A7A?style=for-the-badge&logo=codechef&logoColor=white" alt="beecrowd" />
   </a>
 </div>
 
@@ -213,5 +213,5 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 
 <!-- Footer Animado Tech -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,55:0A2540,100:0D1117&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,55:161B22,100:0D1117&height=110&section=footer" width="100%" alt="Footer" />
 </div>

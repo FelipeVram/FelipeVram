@@ -5,9 +5,9 @@
       <stop offset="100%" stop-color="#161B22"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00D9FF"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
+      <stop offset="0%" stop-color="#2B4C7E"/>
+      <stop offset="50%" stop-color="#4A6FA5"/>
+      <stop offset="100%" stop-color="#4C3A7A"/>
     </linearGradient>
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; font-size: 12px; }
@@ -19,7 +19,7 @@
       .num { fill: #79C0FF; }
       .cmt { fill: #8B949E; font-style: italic; }
       .txt { fill: #C9D1D9; }
-      .acc { fill: #00D9FF; }
+      .acc { fill: #7AA2F7; }
       .ok { fill: #3FB950; }
 
       .line1 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.2s; }
@@ -68,7 +68,7 @@
   <text x="210" y="22" text-anchor="middle" class="title">felipe@unifap: ~/profile.cpp</text>
 
   <!-- Status Dot -->
-  <circle cx="396" cy="18" r="4" fill="#00D9FF" class="pulse"/>
+  <circle cx="396" cy="18" r="4" fill="#7AA2F7" class="pulse"/>
 
   <!-- Code Content -->
   <g class="mono">
@@ -83,6 +83,6 @@
     <text x="18" y="228" class="line9">
       <tspan class="ok">➜</tspan> <tspan class="acc">./run_future</tspan> <tspan class="cmt">// Ready to build &amp; compete!</tspan>
     </text>
-    <rect x="316" y="217" width="8" height="14" fill="#00D9FF" class="cursor"/>
+    <rect x="316" y="217" width="8" height="14" fill="#7AA2F7" class="cursor"/>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <!-- Banner Animado Tech -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E3A5F&height=210&section=header&text=Felipe%20Ara%C3%BAjo&fontSize=52&fontColor=E6EDF3&fontAlignY=38&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%40%20UNIFAP%20%7C%20Programador%20Competitivo%20%7C%20C%2B%2B%20%26%20Python&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Banner Felipe Araújo" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Banner Felipe Araújo" />
 </div>
 
 <!-- Efeito de Digitação -->
@@ -150,10 +150,18 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 
 <div align="center">
   <a href="https://github.com/FelipeVram">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=FelipeVram&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7AA2F7&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="GitHub Stats" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FelipeVram&theme=github_dark" width="90%" alt="GitHub Profile Summary" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/FelipeVram">
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FelipeVram&theme=github_dark" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/FelipeVram">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeVram&layout=compact&langs_count=8&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="Top Languages" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FelipeVram&theme=github_dark" alt="Top Languages" />
   </a>
 </div>
 
@@ -162,14 +170,6 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 <div align="center">
   <a href="https://github.com/FelipeVram">
     <img src="https://streak-stats.demolab.com?user=FelipeVram&theme=transparent&hide_border=false&border=30363D&border_radius=10&background=0D1117&ring=4A6FA5&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/FelipeVram">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipeVram&bg_color=0D1117&color=7AA2F7&line=4A6FA5&point=C9D1D9&area=true&area_color=1E3A5F&border_color=30363D&hide_border=false&radius=10" width="95%" alt="Activity Graph" />
   </a>
 </div>
 
@@ -213,5 +213,5 @@ Olá! Eu sou o **Felipe Araújo**, estudante do **2º semestre de Ciência da Co
 
 <!-- Footer Animado Tech -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,55:161B22,100:0D1117&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer" />
 </div>

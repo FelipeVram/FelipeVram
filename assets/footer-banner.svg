@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" height="100" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="50%" stop-color="#131C2E"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4C3A7A" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2B4C7E" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.55"/>
+    </linearGradient>
+    <style>
+      .wave { animation: drift 10s ease-in-out infinite alternate; }
+      .txt {
+        font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+        font-size: 13px;
+        fill: #8B949E;
+        letter-spacing: 0.5px;
+      }
+      @keyframes drift {
+        from { transform: translateX(-20px); }
+        to { transform: translateX(20px); }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="100" rx="12" fill="url(#fBg)"/>
+  <g class="wave">
+    <path d="M-50,30 C250,70 500,5 820,45 C1000,68 1120,25 1250,40 L1250,0 L-50,0 Z" fill="url(#fWave)"/>
+  </g>
+  <text x="600" y="72" text-anchor="middle" class="txt">&lt;/&gt; Feito com dedicação por Felipe Araújo • UNIFAP</text>
+</svg>
